@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guest List | Welcome Event</title>
+    <link rel="stylesheet" href="static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎊 Welcome to the Celebration!</h1>
+        <p class="tagline">
+          Because every great event starts with amazing people.
+        </p>
+        <div class="banner">✨ Meet our honorable guests ✨</div>
+      </header>
+
+      <section id="guest-section">
+        <div id="loading">Loading guests...</div>
+        <ul id="guest-list" class="guest-list"></ul>
+        <p id="error-message" class="error-message"></p>
+      </section>
+
+      <footer>
+        <p>
+          Powered by <strong>Flask</strong> &amp;
+          <strong>Vanilla JavaScript</strong> 💻
+        </p>
+      </footer>
+    </div>
+
+    <!-- 🎈 Container for dynamic balloons -->
+    <div class="balloon-wrapper"></div>
+
+    <script src="static/script.js"></script>
+  </body>
+</html>
